@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinball Game Machine | Jay Shin</title>
+<meta name="description" content="A two-player mechatronic pinball machine with servo flippers and automatic scoring.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600&family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav aria-label="Main">
+<a href="index.html">Home</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#skills">Skills</a><a href="#contact">Contact</a>
+</nav></header>
+<main id="pinball">
+<section style="padding-bottom:24px"><a class="back" href="index.html#projects">Back to projects</a><h1>Mechatronic Pinball Game Machine</h1>
+<p class="lead">A two-player tabletop pinball game. Each player slides a handle to position a servo flipper and presses a button to swing it. Infrared sensors detect goals and an LCD keeps score.</p>
+<p class="soft" style="margin-top:14px">Boston University, EK210 Engineering Design, Jan to May 2026. Led a team of four.</p></section>
+<div class="wrap"><img class="full" src="img/pinball-machine.jpg" alt="The finished wooden pinball machine with control buttons, LCD and white sliding handle">
+<div class="facts"><div><b>12 × 12 × 6 in</b><span>overall size</span></div><div><b>2.4°</b><span>playfield slope</span></div><div><b>2 Arduinos</b><span>one for flippers, one for scoring</span></div><div><b>About $130</b><span>in parts, on a $200 budget</span></div></div></div>
+<div class="wrap blk"><h2 style="margin-bottom:22px">Gameplay</h2><figure><video controls muted loop playsinline preload="metadata" poster="img/pinball-gameplay.jpg" src="img/pinball-gameplay.mp4"></video><figcaption>A goal takes the LCD score to 1 – 0. The clip has no sound.</figcaption></figure></div>
+<div class="wrap blk two"><div><h2 style="margin-bottom:22px">Design decisions</h2>
+<h3>A sloped playfield keeps the ball moving</h3><p>On a flat field, the ball could stop where neither player could reach it. Tilting each half by 2.4° rolls it back towards a flipper.</p><br>
+<h3>Uneven sides give players a choice</h3><p>One side has three obstacles and a longer 1.9 in flipper. The other has two obstacles and a 1.5 in flipper.</p><br>
+<h3>A guided handle isolates the motor</h3><p>A rectangular plate on each handle lets it slide sideways but stops the player from twisting the servo.</p></div>
+<figure><img src="img/pinball-top.jpg" alt="Playfield from above, showing five obstacles and a blue flipper at each end" loading="lazy"><figcaption>The playfield from above, with a flipper on a sliding rail at each end.</figcaption></figure></div>
+<div class="wrap blk"><h2 style="margin-bottom:22px">CAD</h2><div class="two"><figure><img class="white" src="img/pinball-cad-front.jpg" alt="CAD model with 12 by 12 by 6 inch dimensions" loading="lazy"><figcaption>Control side: LCD, buttons, switch and handle slot.</figcaption></figure><figure><img class="white" src="img/pinball-cad-back.jpg" alt="CAD model from the opposite side" loading="lazy"><figcaption>Opposite side: second player’s buttons and goal opening.</figcaption></figure></div></div>
+<div class="wrap blk"><h2 style="margin-bottom:22px">Electronics and code</h2><div class="two"><figure><img class="white" src="img/pinball-wiring.jpg" alt="Wiring diagram with two Arduino Uno boards, servos, buttons, sensors and an LCD" loading="lazy"><figcaption>Two Arduino Uno boards split the work: flippers on one, goal detection and display on the other.</figcaption></figure><figure><img class="white" src="img/pinball-code-flow.jpg" alt="Flow chart of the flipper loop and the scoring loop" loading="lazy"><figcaption>The flipper and scoring loops run independently.</figcaption></figure></div></div>
+<div class="wrap blk"><h2>Test results</h2><p class="soft" style="margin-top:10px">Final assembly, 10 trials per player. Filled means success.</p><div class="two">
+<div class="trial"><div class="num">80%</div><h3>of hits crossed to the other side</h3><div class="row"><span>Player 1</span><i></i><i></i><i></i><i></i><i></i><i class=no></i><i></i><i class=no></i><i></i><i></i></div><div class="row"><span>Player 2</span><i></i><i class=no></i><i></i><i></i><i></i><i></i><i></i><i class=no></i><i></i><i></i></div><p class="soft" style="margin-top:14px">Down from 85% on the prototype, because the added obstacles blocked some shots.</p></div>
+<div class="trial"><div class="num">90%</div><h3>of goals were detected</h3><div class="row"><span>Player 1</span><i></i><i></i><i></i><i></i><i class=no></i><i></i><i></i><i></i><i></i><i></i></div><div class="row"><span>Player 2</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=no></i></div><p class="soft" style="margin-top:14px">Up from 87.5% on the prototype, after the infrared sensors were realigned.</p></div></div>
+<p style="margin-top:28px">In a survey of 10 players, 9 found the game convenient and 7 found it fun. The target was 70% for each.</p></div>
+<div class="wrap blk" style="padding-bottom:80px"><h2 style="margin-bottom:14px">What I would change</h2><p>Higher-torque servo motors would hit harder and make the game faster. Next time, I would test several motors before choosing one.</p></div>
+</main>
+<footer id="contact"><div class="wrap">
+<div><h2>Get in touch</h2><p>Boston, MA</p></div>
+<div><a href="mailto:jyshin362@gmail.com">jyshin362@gmail.com</a><a href="https://www.linkedin.com/in/jayshin03">LinkedIn</a><a href="https://github.com/jayshin03">GitHub</a></div>
+</div></footer>
+</body>
+</html>
